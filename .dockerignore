@@ -1,0 +1,10 @@
+node_modules
+dist
+.npm-cache
+.git
+*.log
+coverage
+.gitignore
+Dockerfile
+docker-compose.yml
+.dockerignore

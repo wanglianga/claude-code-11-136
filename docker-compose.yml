@@ -1,0 +1,10 @@
+services:
+  regex-lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: regex-lab:latest
+    container_name: regex-lab
+    ports:
+      - "8080:80"
+    restart: unless-stopped
